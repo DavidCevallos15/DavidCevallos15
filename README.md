@@ -1,5 +1,5 @@
 <a href="https://davidcevallos.me">
-  <img src="./assets/header.svg" width="100%" alt="David Cevallos — Full-Stack Developer. Software que conecta con las personas. Ecuador." />
+  <img src="./assets/header.gif" width="100%" alt="David Cevallos — Desarrollador Full-Stack y fundador de Manabit. Webs que trabajan por tu negocio. davidcevallos.me" />
 </a>
 
 <p align="center">
