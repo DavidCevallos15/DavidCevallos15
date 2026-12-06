@@ -1,9 +1,9 @@
-<a href="https://davidcevallos.vercel.app">
+<a href="https://davidcevallos.me">
   <img src="./assets/header.svg" width="100%" alt="David Cevallos — Full-Stack Developer. Software que conecta con las personas. Ecuador." />
 </a>
 
 <p align="center">
-  <a href="https://davidcevallos.vercel.app"><strong>Portafolio ↗</strong></a> &nbsp; / &nbsp;
+  <a href="https://davidcevallos.me"><strong>Portafolio ↗</strong></a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/jimmy-david-cevallos-zambrano-859876191">LinkedIn</a> &nbsp; / &nbsp;
   <a href="https://youtube.com/@JimmyCevaZam">YouTube</a> &nbsp; / &nbsp;
   <a href="https://github.com/DavidCevallos15?tab=repositories">Repositorios</a>
@@ -80,7 +80,7 @@ Proyecto de titulación para el **Hospital Provincial General Dr. Verdi Cevallos
 
 </details>
 
-[Sitio institucional ↗](https://hpvc.gob.ec) · [Caso de estudio en mi portafolio](https://davidcevallos.vercel.app)
+[Sitio institucional ↗](https://hpvc.gob.ec) · [Caso de estudio en mi portafolio](https://davidcevallos.me)
 
 ### Inforario · Herramientas para estudiantes de la UTM
 
@@ -119,6 +119,6 @@ Un proyecto que parte de una necesidad cercana: **organizar los horarios univers
 
 Me interesa construir productos que las personas puedan entender, usar y mantener.
 
-**[Conversemos en LinkedIn ↗](https://www.linkedin.com/in/jimmy-david-cevallos-zambrano-859876191)** · [Conoce mi trabajo](https://davidcevallos.vercel.app) · [Mira lo que comparto](https://youtube.com/@JimmyCevaZam)
+**[Conversemos en LinkedIn ↗](https://www.linkedin.com/in/jimmy-david-cevallos-zambrano-859876191)** · [Conoce mi trabajo](https://davidcevallos.me) · [Mira lo que comparto](https://youtube.com/@JimmyCevaZam)
 
 <img src="./assets/footer.svg" width="100%" alt="Diseñado, desarrollado y mantenido. David Cevallos · Ecuador." />
